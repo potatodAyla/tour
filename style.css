@@ -1,0 +1,10 @@
+body {
+  font-family: "Lato", sans-serif;
+}
+
+.bg-navbar {
+  background: lightblue;
+}
+.navbar {
+  padding: 20px;
+}
